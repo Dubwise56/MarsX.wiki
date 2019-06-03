@@ -8,4 +8,4 @@
 
 [![Foo](https://i.imgur.com/5Szqiqo.png)](https://www.patreon.com/dubwise56)
 
-### Discord for my mods: [Discord](https://discord.gg/bajcjsu)
+### Discord for MarsX: [Discord](https://discord.gg/QqF5P7D)
